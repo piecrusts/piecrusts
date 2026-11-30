@@ -1,3 +1,5 @@
+### hey guys go color my tree! im trying to get more messages than i did last year (only 10 lmao). Please dont use the ai version (decomytree), ok anyway here it is <a href="https://colormytree.me/2026/01M5VK4NVPPTFVHK8E7XR4XJR9">tree
+
 <p align="center">
 <a href="https://hits.sh/github.com/piecrusts/"><img src="https://hits.sh/github.com/piecrusts.svg?label=angels&color=457b9d&labelColor=003049" (https://hits.sh/github.com/piecrusts/)" alt="Hits">
  <p align="center">
